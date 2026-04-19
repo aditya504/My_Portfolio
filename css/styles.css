@@ -1,0 +1,90 @@
+/* Custom styles for portfolio */
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Mobile menu toggle */
+#mobile-menu {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out;
+}
+
+#mobile-menu.open {
+    max-height: 500px;
+}
+
+/* Button animations */
+button, a[role="button"] {
+    transition: all 0.3s ease;
+}
+
+button:active, a[role="button"]:active {
+    transform: scale(0.98);
+}
+
+/* Link hover effects */
+a {
+    transition: color 0.2s ease;
+}
+
+/* Form styling */
+input, textarea {
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input:focus, textarea:focus {
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+/* Smooth fade-in for sections */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+section {
+    animation: fadeIn 0.6s ease-out;
+}
+
+/* Card hover effects */
+.shadow-lg {
+    transition: all 0.3s ease;
+}
+
+.shadow-lg:hover {
+    transform: translateY(-4px);
+}
+
+/* Skill badge styling */
+.bg-blue-100, .bg-green-100, .bg-purple-100, .bg-orange-100 {
+    transition: all 0.2s ease;
+}
+
+.bg-blue-100:hover, .bg-green-100:hover, .bg-purple-100:hover, .bg-orange-100:hover {
+    transform: scale(1.05);
+}
+
+/* Timeline styling */
+.border-b {
+    transition: border-color 0.3s ease;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 1.5rem;
+    }
+    
+    h2 {
+        font-size: 2rem;
+    }
+}

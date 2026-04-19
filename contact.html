@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Aditya Narayana Vengala DevOps Engineer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-slate-50 text-slate-900">
+    <!-- Navigation -->
+    <nav class="sticky top-0 bg-white shadow-sm z-50">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-slate-900"><a href="index.html">Aditya Narayana Vengala</a></h1>
+            <ul class="hidden md:flex space-x-8 text-sm font-medium">
+                <li><a href="index.html#about" class="text-slate-700 hover:text-blue-600 transition">About</a></li>
+                <li><a href="experience.html" class="text-slate-700 hover:text-blue-600 transition">Experience</a></li>
+                <li><a href="skills.html" class="text-slate-700 hover:text-blue-600 transition">Skills</a></li>
+                <li><a href="projects.html" class="text-slate-700 hover:text-blue-600 transition">Projects</a></li>
+                <li><a href="contact.html" class="text-slate-700 hover:text-blue-600 transition">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <section class="bg-gradient-to-r from-slate-900 to-slate-800 text-white py-12 px-6">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold mb-2">Get In Touch</h2>
+            <p class="text-slate-300">Have a project or question? Let's talk!</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="py-16 px-6">
+        <div class="max-w-4xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-12">
+
+                <!-- Contact Info -->
+                <div>
+                    <h3 class="text-2xl font-bold mb-6 text-slate-900">Contact Information</h3>
+                    
+                    <div class="space-y-6">
+                        <div class="flex gap-4">
+                            <div class="text-2xl text-blue-600 flex-shrink-0">📧</div>
+                            <div>
+                                <p class="font-semibold text-slate-900">Email</p>
+                                <a href="mailto:aditya.narayan8074@gmail.com" class="text-blue-600 hover:text-blue-700 transition">aditya.narayan8074@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <div class="text-2xl text-blue-600 flex-shrink-0">💼</div>
+                            <div>
+                                <p class="font-semibold text-slate-900">LinkedIn</p>
+                                <a href="https://linkedin.com/in/aditya-narayana-vengala" target="_blank" class="text-blue-600 hover:text-blue-700 transition">linkedin.com/in/aditya-narayana-vengala</a>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <div class="text-2xl text-blue-600 flex-shrink-0">🐙</div>
+                            <div>
+                                <p class="font-semibold text-slate-900">GitHub</p>
+                                <a href="https://github.com" target="_blank" class="text-blue-600 hover:text-blue-700 transition">github.com/aditya-devops</a>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <div class="text-2xl text-blue-600 flex-shrink-0">📱</div>
+                            <div>
+                                <p class="font-semibold text-slate-900">Phone</p>
+                                <a href="tel:+918341320080" class="text-blue-600 hover:text-blue-700 transition">+91-8341320080</a>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <div class="text-2xl text-blue-600 flex-shrink-0">📍</div>
+                            <div>
+                                <p class="font-semibold text-slate-900">Location</p>
+                                <p class="text-slate-700">India</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-10 p-6 bg-blue-50 rounded-lg border border-blue-200">
+                        <p class="text-slate-700 leading-relaxed">
+                            I'm open to exciting opportunities in DevOps engineering, cloud architecture, and infrastructure automation. 
+                            Whether you have a project in mind or just want to connect, feel free to reach out!
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div>
+                    <h3 class="text-2xl font-bold mb-6 text-slate-900">Send Me a Message</h3>
+                    
+                    <form id="contact-form" class="space-y-4">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-slate-900 mb-2">Name</label>
+                            <input type="text" id="name" name="name" required class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:outline-none focus:border-blue-600 transition" placeholder="Your name">
+                        </div>
+
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-slate-900 mb-2">Email</label>
+                            <input type="email" id="email" name="email" required class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:outline-none focus:border-blue-600 transition" placeholder="Your email">
+                        </div>
+
+                        <div>
+                            <label for="subject" class="block text-sm font-medium text-slate-900 mb-2">Subject</label>
+                            <input type="text" id="subject" name="subject" required class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:outline-none focus:border-blue-600 transition" placeholder="Message subject">
+                        </div>
+
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-slate-900 mb-2">Message</label>
+                            <textarea id="message" name="message" required rows="5" class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:outline-none focus:border-blue-600 transition resize-none" placeholder="Your message..."></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 rounded-lg transition">
+                            Send Message
+                        </button>
+                    </form>
+
+                    <p class="text-sm text-slate-600 mt-4">
+                        💡 <strong>Note:</strong> This form uses <a href="https://formspree.io" target="_blank" class="text-blue-600 hover:text-blue-700">Formspree</a> to send emails. 
+                        You'll need to configure it first. See the README for setup instructions.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-300 py-8 px-6 mt-12">
+        <div class="max-w-6xl mx-auto flex justify-between items-center flex-wrap gap-4">
+            <p>&copy; 2026 Aditya Narayana Vengala. All rights reserved.</p>
+            <div class="flex gap-6">
+                <a href="https://linkedin.com/in/aditya-narayana-vengala" target="_blank" class="hover:text-white transition">LinkedIn</a>
+                <a href="https://github.com" target="_blank" class="hover:text-white transition">GitHub</a>
+                <a href="mailto:aditya.narayan8074@gmail.com" class="hover:text-white transition">Email</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
